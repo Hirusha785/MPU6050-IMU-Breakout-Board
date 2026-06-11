@@ -1,0 +1,11 @@
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\MPU6050 Accelerometer Gyroscope\MPU6050 Accelerometer Gyroscope-F_Cu.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\MPU6050 Accelerometer Gyroscope\MPU6050 Accelerometer Gyroscope-B_Cu.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\MPU6050 Accelerometer Gyroscope\MPU6050 Accelerometer Gyroscope-F_Paste.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\MPU6050 Accelerometer Gyroscope\MPU6050 Accelerometer Gyroscope-B_Paste.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\MPU6050 Accelerometer Gyroscope\MPU6050 Accelerometer Gyroscope-F_Silkscreen.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\MPU6050 Accelerometer Gyroscope\MPU6050 Accelerometer Gyroscope-B_Silkscreen.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\MPU6050 Accelerometer Gyroscope\MPU6050 Accelerometer Gyroscope-F_Mask.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\MPU6050 Accelerometer Gyroscope\MPU6050 Accelerometer Gyroscope-B_Mask.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\MPU6050 Accelerometer Gyroscope\MPU6050 Accelerometer Gyroscope-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\MPU6050 Accelerometer Gyroscope\MPU6050 Accelerometer Gyroscope-job.gbrjob'.
+Info: Done.

@@ -1,0 +1,281 @@
+** Drc report for MPU6050 Accelerometer Gyroscope.kicad_pcb **
+** Created on 2026-06-11T19:21:04+0530 **
+
+** Found 79 DRC violations **
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(161.1625 mm, 92.0875 mm): Track [/SDA] on B.Cu, length 0.1237 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0794 mm)
+    Rule: netclass 'Default'; error
+    @(162.1250 mm, 91.7000 mm): Via [GND] on F.Cu - B.Cu
+    @(161.6118 mm, 92.6000 mm): Track [Net-(U2-REGOUT)] on F.Cu, length 0.6364 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1750 mm)
+    Rule: netclass 'Default'; error
+    @(168.8500 mm, 92.6000 mm): Via [GND] on F.Cu - B.Cu
+    @(169.2000 mm, 91.6750 mm): Pad 2 [+3.3V] of C1 on F.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2294 mm)
+    Rule: board setup constraints hole; error
+    @(161.6118 mm, 92.6000 mm): Track [Net-(U2-REGOUT)] on F.Cu, length 0.6364 mm
+    @(162.1250 mm, 91.7000 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1750 mm)
+    Rule: netclass 'Default'; error
+    @(168.6500 mm, 89.1250 mm): Via [GND] on F.Cu - B.Cu
+    @(167.7250 mm, 88.8000 mm): Pad 1 [+3.3V] of C2 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0750 mm)
+    Rule: netclass 'Default'; error
+    @(162.0618 mm, 92.1500 mm): Track [Net-(U2-REGOUT)] on F.Cu, length 3.4882 mm
+    @(162.1250 mm, 91.7000 mm): Via [GND] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2250 mm)
+    Rule: board setup constraints hole; error
+    @(162.0618 mm, 92.1500 mm): Track [Net-(U2-REGOUT)] on F.Cu, length 3.4882 mm
+    @(162.1250 mm, 91.7000 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(150.5000 mm, 93.8750 mm): Via [GND] on F.Cu - B.Cu
+    @(150.0750 mm, 94.3500 mm): Track [+5V] on F.Cu, length 0.9250 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(161.3000 mm, 91.2250 mm): Track [/INT] on F.Cu, length 3.4799 mm
+    @(162.1250 mm, 91.7000 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0316 mm)
+    Rule: netclass 'Default'; error
+    @(162.9000 mm, 90.3500 mm): Track [/SDA] on B.Cu, length 2.4572 mm
+    @(162.1250 mm, 91.7000 mm): Via [GND] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1816 mm)
+    Rule: board setup constraints hole; error
+    @(162.9000 mm, 90.3500 mm): Track [/SDA] on B.Cu, length 2.4572 mm
+    @(162.1250 mm, 91.7000 mm): Via [GND] on F.Cu - B.Cu
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(149.8750 mm, 110.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(150.6350 mm, 104.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(152.4150 mm, 110.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(153.1750 mm, 104.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(154.9550 mm, 110.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(155.7150 mm, 104.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(157.4950 mm, 110.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(158.2550 mm, 104.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(160.0350 mm, 110.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(160.7950 mm, 104.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(162.5750 mm, 110.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(163.3350 mm, 104.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(165.1150 mm, 110.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(165.8750 mm, 104.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(167.6550 mm, 110.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(167.7550 mm, 104.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(167.8750 mm, 104.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(167.9950 mm, 104.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(168.1150 mm, 104.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(168.2350 mm, 104.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(168.3550 mm, 104.8250 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(146.9350 mm, 82.8750 mm): Rectangle on Edge.Cuts
+    @(168.4150 mm, 104.8250 mm): Segment on F.Silkscreen
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(153.9500 mm, 92.8000 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(168.8500 mm, 92.6000 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(157.7000 mm, 95.9750 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(149.5250 mm, 88.1000 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(169.6000 mm, 92.6250 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(153.9500 mm, 94.8000 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(168.6750 mm, 88.3526 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(162.1250 mm, 91.7000 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(168.6500 mm, 89.1250 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(149.5000 mm, 89.6750 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(153.1750 mm, 88.5500 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(149.5250 mm, 87.4250 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(157.7250 mm, 90.1750 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(167.0250 mm, 97.0000 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(155.4000 mm, 87.8250 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(150.5000 mm, 93.8750 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(148.5250 mm, 91.2250 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(168.6100 mm, 94.7500 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(149.5000 mm, 90.3250 mm): Via [GND] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(162.0000 mm, 93.0250 mm): Via [/AD0] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(165.2250 mm, 95.8250 mm): Via [/AD0] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(155.0000 mm, 94.8750 mm): Via [/SCL] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(161.5250 mm, 90.3250 mm): Via [/SCL] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(155.9250 mm, 95.3000 mm): Via [/SDA] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(162.9000 mm, 90.3000 mm): Via [/SDA] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(160.2500 mm, 96.0500 mm): Via [/XDA] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(163.8750 mm, 96.0500 mm): Via [/XDA] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(167.5750 mm, 91.6250 mm): Via [/XCL] on F.Cu - B.Cu
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(161.6750 mm, 97.7000 mm): Via [/XCL] on F.Cu - B.Cu
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(169.4000 mm, 94.8250 mm): Reference 'C1'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(150.4000 mm, 86.4000 mm): Reference 'C5'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(153.6500 mm, 85.9750 mm): Reference 'D1'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(158.8250 mm, 89.0500 mm): Reference 'R5'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(166.5500 mm, 91.9250 mm): Reference 'C3'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(153.8750 mm, 95.2250 mm): Reference 'C4'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(168.5250 mm, 87.2000 mm): Reference 'C2'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(150.3500 mm, 91.4750 mm): Reference 'C7'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(155.7250 mm, 92.9250 mm): Reference 'U2'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(162.9500 mm, 85.9250 mm): Reference 'R2'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(160.4500 mm, 85.9250 mm): Reference 'R1'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(163.9000 mm, 91.9000 mm): Reference 'R3'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(153.1500 mm, 90.7500 mm): Reference 'C6'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(148.1250 mm, 94.0500 mm): Reference 'U1'
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(165.4750 mm, 87.2750 mm): Reference 'R4'
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(171.4000 mm, 82.3750 mm): Zone [GND] on F.Cu
+    @(157.7250 mm, 90.9000 mm): Pad 18 [GND] of U2 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(171.4000 mm, 82.3750 mm): Zone [GND] on F.Cu
+    @(150.5000 mm, 92.9625 mm): Pad 2 [GND] of U1 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **
